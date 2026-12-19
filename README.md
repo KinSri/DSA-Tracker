@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/KinSri/DSA-Tracker/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/KinSri/DSA-Tracker/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/KinSri/DSA-Tracker/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/KinSri/DSA-Tracker/tree/main/0016-3sum-closest/) | Medium |
 | [0048-rotate-image](https://github.com/KinSri/DSA-Tracker/tree/main/0048-rotate-image/) | Medium |
@@ -49,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/KinSri/DSA-Tracker/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/KinSri/DSA-Tracker/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/KinSri/DSA-Tracker/tree/main/0016-3sum-closest/) | Medium |
 | [0075-sort-colors](https://github.com/KinSri/DSA-Tracker/tree/main/0075-sort-colors/) | Medium |
@@ -93,4 +95,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/KinSri/DSA-Tracker/tree/main/0053-maximum-subarray/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/KinSri/DSA-Tracker/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
